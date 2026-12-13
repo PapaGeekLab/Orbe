@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<theme>
+    <format-version>4.0</format-version>
+    <themecolor>3</themecolor>
+    <label>Orbe</label>
+    <fontcolor>#FFE6F7FF</fontcolor>
+    <fontshadowcolor>#FF000814</fontshadowcolor>
+    <focuscolor>#FF6ED7FF</focuscolor>
+    <homescreen-dimmer>#00FFFFFF</homescreen-dimmer>
+    <functionscreen-dimmer>#00FFFFFF</functionscreen-dimmer>
+    <titlename-dimmer>#00FFFFFF</titlename-dimmer>
+    <homebgm-enable>False</homebgm-enable>
+</theme>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<psproject fmt="gp4" version="1000">
+  <volume>
+    <volume_type>pkg_ps4_theme</volume_type>
+    <volume_id></volume_id>
+    <volume_ts>2026-12-13 12:00:00</volume_ts>
+    <package content_id="IV0000-ORBE00001_00-ORBETHEME0000001" passcode="00000000000000000000000000000000"/>
+  </volume>
+  <files img_no="0">
+    <file targ_path="sce_sys/icon0.png" orig_path="Image0\sce_sys\icon0.png"/>
+    <file targ_path="sce_sys/param.sfo" orig_path="Image0\sce_sys\param.sfo"/>
+    <file targ_path="sce_sys/pic1.png" orig_path="Image0\sce_sys\pic1.png"/>
+    <file targ_path="texture/background/functionscreen.png" orig_path="Image0\texture\background\functionscreen.png"/>
+    <file targ_path="texture/background/homescreen.png" orig_path="Image0\texture\background\homescreen.png"/>
+    <file targ_path="texture/content_icon/browser.png" orig_path="Image0\texture\content_icon\browser.png"/>
+    <file targ_path="texture/content_icon/disc.png" orig_path="Image0\texture\content_icon\disc.png"/>
+    <file targ_path="texture/content_icon/discoverlay.png" orig_path="Image0\texture\content_icon\discoverlay.png"/>
+    <file targ_path="texture/content_icon/folder.png" orig_path="Image0\texture\content_icon\folder.png"/>
+    <file targ_path="texture/content_icon/gallery.png" orig_path="Image0\texture\content_icon\gallery.png"/>
+    <file targ_path="texture/content_icon/library.png" orig_path="Image0\texture\content_icon\library.png"/>
+    <file targ_path="texture/content_icon/livefromps.png" orig_path="Image0\texture\content_icon\livefromps.png"/>
+    <file targ_path="texture/content_icon/shareplay.png" orig_path="Image0\texture\content_icon\shareplay.png"/>
+    <file targ_path="texture/content_icon/tvvideo.png" orig_path="Image0\texture\content_icon\tvvideo.png"/>
+    <file targ_path="texture/content_icon/usbmusic.png" orig_path="Image0\texture\content_icon\usbmusic.png"/>
+    <file targ_path="texture/function_icon/community.png" orig_path="Image0\texture\function_icon\community.png"/>
+    <file targ_path="texture/function_icon/community_glow.png" orig_path="Image0\texture\function_icon\community_glow.png"/>
+    <file targ_path="texture/function_icon/event.png" orig_path="Image0\texture\function_icon\event.png"/>
+    <file targ_path="texture/function_icon/event_glow.png" orig_path="Image0\texture\function_icon\event_glow.png"/>
+    <file targ_path="texture/function_icon/friend.png" orig_path="Image0\texture\function_icon\friend.png"/>
+    <file targ_path="texture/function_icon/friend_glow.png" orig_path="Image0\texture\function_icon\friend_glow.png"/>
+    <file targ_path="texture/function_icon/message.png" orig_path="Image0\texture\function_icon\message.png"/>
+    <file targ_path="texture/function_icon/message_glow.png" orig_path="Image0\texture\function_icon\message_glow.png"/>
+    <file targ_path="texture/function_icon/notification.png" orig_path="Image0\texture\function_icon\notification.png"/>
+    <file targ_path="texture/function_icon/notification_glow.png" orig_path="Image0\texture\function_icon\notification_glow.png"/>
+    <file targ_path="texture/function_icon/party.png" orig_path="Image0\texture\function_icon\party.png"/>
+    <file targ_path="texture/function_icon/party_glow.png" orig_path="Image0\texture\function_icon\party_glow.png"/>
+    <file targ_path="texture/function_icon/power.png" orig_path="Image0\texture\function_icon\power.png"/>
+    <file targ_path="texture/function_icon/power_glow.png" orig_path="Image0\texture\function_icon\power_glow.png"/>
+    <file targ_path="texture/function_icon/setting.png" orig_path="Image0\texture\function_icon\setting.png"/>
+    <file targ_path="texture/function_icon/setting_glow.png" orig_path="Image0\texture\function_icon\setting_glow.png"/>
+    <file targ_path="texture/function_icon/trophy.png" orig_path="Image0\texture\function_icon\trophy.png"/>
+    <file targ_path="texture/function_icon/trophy_glow.png" orig_path="Image0\texture\function_icon\trophy_glow.png"/>
+    <file targ_path="texture/preview.png" orig_path="Image0\texture\preview.png"/>
+    <file targ_path="theme.xml" orig_path="Image0\theme.xml"/>
+  </files>
+  <rootdir>
+    <dir targ_name="sce_sys"/>
+    <dir targ_name="texture">
+      <dir targ_name="background"/>
+      <dir targ_name="content_icon"/>
+      <dir targ_name="function_icon"/>
+    </dir>
+  </rootdir>
+</psproject>
