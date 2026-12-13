@@ -4,6 +4,8 @@ Thème statique pour PS4 en homebrew : fond bleu nuit, orbe lumineux et icônes 
 
 ![Aperçu du thème Orbe](Image0/texture/preview.png)
 
+📖 L'histoire de ce thème (et de l'octet qui l'empêchait de s'installer) : [article en français](https://papageeklab.com/fr/carnet/theme-ps4) · [em português](https://papageeklab.com/pt/carnet/theme-ps4) · [in English](https://papageeklab.com/en/carnet/theme-ps4)
+
 ## Ce que contient ce dépôt
 - `Image0/` : les sources du thème (fonds, icônes, `theme.xml`, `param.sfo`).
 - `orbe-theme.gp4` : le projet de paquet pour LibOrbisPkg (PkgTool).
@@ -53,6 +55,6 @@ PS4 et PlayStation sont des marques de Sony Interactive Entertainment. Ce projet
 ---
 
 ## English
-**Orbe** is a static theme for homebrew-enabled PS4 consoles. The source files are in `Image0/`, and the ready-to-install `.pkg` is in Releases (install it with GoldHEN's Package Installer). Tip: LibOrbisPkg leaves the package header's IRO tag (offset `0x98`) at `0`. A theme package needs `2`, otherwise it installs silently and never shows up. After changing it, recompute the header digest (`0xFE0`) and signature (`0x1000`), as shown above. License: CC BY-NC-SA 4.0, © 2026 PapaGeekLab. Not affiliated with Sony.
+**Orbe** is a static theme for homebrew-enabled PS4 consoles. The source files are in `Image0/`, and the ready-to-install `.pkg` is in Releases (install it with GoldHEN's Package Installer). Tip: LibOrbisPkg leaves the package header's IRO tag (offset `0x98`) at `0`. A theme package needs `2`, otherwise it installs silently and never shows up. After changing it, recompute the header digest (`0xFE0`) and signature (`0x1000`), as shown above. License: CC BY-NC-SA 4.0, © 2026 PapaGeekLab. Not affiliated with Sony. The story behind it: [papageeklab.com/en/carnet/theme-ps4](https://papageeklab.com/en/carnet/theme-ps4).
 
 Un projet [PapaGeekLab](https://papageeklab.com).
